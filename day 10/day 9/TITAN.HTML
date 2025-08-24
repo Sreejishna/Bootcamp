@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TITAN - Men's Collection</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body::before {
+      content: ""; position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+      background: rgba(255,255,255,0.7); z-index: -1;
+    }
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 20px; background-color: pink; flex-wrap: wrap;
+    }
+    nav ul { display: flex; list-style: none; gap: 15px; align-items: center; }
+    li { padding: 0 10px; }
+    .img1.banner img { width: 100%; height: 250px; object-fit: cover; display: block; }
+    .tex { margin: 10px 0; font-size: 18px; font-weight: bold; text-align: center; }
+    .cards-container { display: flex; flex-wrap: wrap; gap: 15px; justify-content: center; padding: 20px; }
+    .cards { width: 250px; height: 350px; border: 2px solid white; border-radius: 10px; 
+      box-shadow: 5px 5px 5px rgba(184, 183, 182, 0.8); background: white; overflow: hidden; 
+      display: flex; flex-direction: column; transition: 0.3s; cursor: pointer;
+    }
+    .cards:hover { opacity: 0.8; transform: translateY(-6px); }
+    .cardsimg { flex: 1; width: 100%; object-fit: cover; }
+    .sree { text-align: center; padding: 10px; font-weight: bold; display: flex; align-items: center; justify-content: center; }
+    footer { background-color: #222; color: white; padding: 30px 15px; margin-top: 40px; }
+    footer .footer-top { display: flex; flex-wrap: wrap; justify-content: space-around; gap: 20px; text-align: left; }
+    footer .footer-section { max-width: 300px; }
+    footer h3 { margin-bottom: 10px; color: pink; }
+    footer .social-icons { margin-top: 10px; }
+    footer .social-icons a { color: white; margin: 0 8px; font-size: 18px; text-decoration: none; transition: 0.3s; }
+    footer .social-icons a:hover { color: pink; }
+    footer .footer-bottom { text-align: center; margin-top: 20px; font-size: 13px; border-top: 1px solid #444; padding-top: 10px; opacity: 0.8; }
+    @media (max-width: 768px) {
+      .image-row { flex-direction: column; align-items: center; }
+      .image-row .img1 img { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>TITAN</h1>
+    <nav class="nav1">
+      <ul>
+        <li><a href="index.html" style="text-decoration:none; color:black;">Home</a></li>
+        <li>Men</li>
+        <li><a href="women.html" style="text-decoration:none; color:black;">Women</a></li>
+        <li>Smart Watches</li>
+        <li>Premium Watches</li>
+        <li>International Brands</li>
+      </ul>
+    </nav>
+    <nav class="nav2">
+      <ul>
+        <li><i class="fa-regular fa-circle-user"></i> Account</li>
+        <li><i class="fa-regular fa-heart"></i> Wishlist</li>
+        <li><i class="fa-solid fa-cart-shopping"></i> Cart</li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Banner -->
+  <div class="img1 banner">
+    <img src="men_banner.webp" alt="Titan Men's Collection">
+    <div class="tex">Explore the Timeless Men's Collection</div>
+  </div>
+
+  <!-- Men's Collection Cards -->
+  <div class="cards-container">
+    <div class="cards">
+      <img class="cardsimg" src="TITAN.HTML" alt="Classic Leather Watch">
+      <p class="sree">Classic Leather Watch</p>
+    </div>
+    <div class="cards">
+      <img class="cardsimg" src="t2.webp" alt="Steel Chronograph">
+      <p class="sree">Steel Chronograph</p>
+    </div>
+    <div class="cards">
+      <img class="cardsimg" src="t3.webp" alt="Minimalist Design">
+      <p class="sree">Minimalist Design</p>
+    </div>
+  </div>
